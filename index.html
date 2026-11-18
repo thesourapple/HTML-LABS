@@ -11,14 +11,14 @@
   <!-- Шапка: логотип и меню -->
   <header class="header">
     <h1 class="logo"><a href="index.html">Мир динозавров / эпоха гигантов</a></h1><nav class="menu">
-      <a class="active" href="index.html">Главная</a><a href="#predators">Хищники</a><a href="#herbivores">Травоядные</a><a href="#table">Таблица</a>
+      <a class="active" href="index.html">Главная</a><a href="#predators">Хищники</a><a href="#herbivores">Травоядные</a><a href="#gallery">Галерея</a>
     </nav>
   </header>
 
   <main class="page">
 
     <!-- Верхняя галерея: две строки по два рисунка -->
-    <div class="gallery">
+    <div class="gallery" id="gallery">
       <div class="g-small"><img src="images/wide1.jpg" alt="Динозавры"></div><div class="g-big"><img src="images/wide2.jpg" alt="Динозавры"></div>
     </div>
     <div class="gallery">
@@ -28,26 +28,26 @@
     <!-- Основная часть: левая колонка, центр, правая колонка -->
     <div class="middle">
 
-      <aside class="side">
+      <aside class="side" id="predator-cards">
         <div class="card">
           <img src="images/trex.jpg" alt="Тираннозавр">
           <h2>Тираннозавр</h2>
-          <p>Король хищников <a href="#">...</a></p>
+          <p>Король хищников</p>
         </div>
         <div class="card">
           <img src="images/velociraptor.jpg" alt="Велоцираптор">
           <h2>Велоцираптор</h2>
-          <p>Пернатый охотник <a href="#">...</a></p>
+          <p>Пернатый охотник</p>
         </div>
         <div class="card">
           <img src="images/spinosaurus.jpg" alt="Спинозавр">
           <h2>Спинозавр</h2>
-          <p>Ловец рыбы <a href="#">...</a></p>
+          <p>Ловец рыбы</p>
         </div>
-        <div class="card">
+        <div class="card" id="gallimimus">
           <img src="images/gallimimus.jpg" alt="Галлимим">
           <h2>Галлимим</h2>
-          <p>Быстрый бегун <a href="#">...</a></p>
+          <p>Быстрый бегун</p>
         </div>
       </aside><div class="center">
 
@@ -63,11 +63,11 @@
           </div><div class="card">
             <img src="images/gallimimus.jpg" alt="Всеядные динозавры">
             <h2>Всеядные</h2>
-            <p>Ели всё подряд <a href="#">...</a></p>
+            <p>Разнообразное питание <a href="#gallimimus">...</a></p>
           </div><div class="card">
-            <img src="images/stegosaurus.jpg" alt="Таблица динозавров">
-            <h2>Таблица</h2>
-            <p>72 вида в цифрах <a href="#table">...</a></p>
+            <img src="images/stegosaurus.jpg" alt="Галерея динозавров">
+            <h2>Галерея</h2>
+            <p>Мир древних ящеров <a href="#gallery">...</a></p>
           </div>
         </div>
 
@@ -81,7 +81,7 @@
               многих были заметно короче. Самые известные хищники — тираннозавр, спинозавр
               и велоцираптор. От небольших тероподов позже произошли современные птицы.
             </p>
-            <a class="button" href="#">Подробнее»</a>
+            <a class="button" href="#predator-cards">К видам »</a>
           </section><section class="box box-right" id="herbivores">
             <h2>Травоядные динозавры</h2>
             <p>
@@ -91,37 +91,37 @@
               шипами стегозавра и костяной булавой анкилозавра.
             </p>
             <img class="box-img" src="images/herbivores.jpg" alt="Травоядные динозавры">
-            <a class="button" href="#">Подробнее»</a>
+            <a class="button" href="#herbivore-cards">К видам »</a>
           </section>
         </div>
 
-      </div><aside class="side">
+      </div><aside class="side" id="herbivore-cards">
         <div class="card">
           <img src="images/triceratops.jpg" alt="Трицератопс">
           <h2>Трицератопс</h2>
-          <p>Три рога и воротник <a href="#">...</a></p>
+          <p>Три рога и воротник</p>
         </div>
         <div class="card">
           <img src="images/stegosaurus.jpg" alt="Стегозавр">
           <h2>Стегозавр</h2>
-          <p>Пластины на спине <a href="#">...</a></p>
+          <p>Пластины на спине</p>
         </div>
         <div class="card">
           <img src="images/diplodocus.jpg" alt="Диплодок">
           <h2>Диплодок</h2>
-          <p>Шея длиной 7 м <a href="#">...</a></p>
+          <p>Шея длиной 7 м</p>
         </div>
         <div class="card">
           <img src="images/ankylosaurus.jpg" alt="Анкилозавр">
           <h2>Анкилозавр</h2>
-          <p>Булава на хвосте <a href="#">...</a></p>
+          <p>Булава на хвосте</p>
         </div>
       </aside>
 
     </div>
   </main>
 
-  <footer class="footer" id="table">
+  <footer class="footer">
     <p>© 2026 · Группа Б9124-09.03.04 · Кислинский И.А.</p>
   </footer>
 
