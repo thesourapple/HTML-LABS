@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мир динозавров — эпоха гигантов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header" id="home">
+    <h1 class="logo">Мир динозавров / эпоха гигантов</h1>
+    <nav class="menu" aria-label="Основная навигация">
+      <a class="active" href="#home" aria-current="page">Главная</a>
+      <a href="#predators">Хищники</a>
+      <a href="#herbivores">Травоядные</a>
+      <a href="#gallery">Галерея</a>
+    </nav>
+  </header>
+  <main class="page">
+    <div class="gallery" id="gallery" role="group" aria-label="Галерея динозавров">
+      <div class="gallery-column">
+        <img src="images/wide1.jpg" alt="Динозавры в доисторическом пейзаже">
+        <img src="images/wide2.jpg" alt="Мир древних рептилий">
+      </div>
+      <div class="gallery-column">
+        <img class="short" src="images/wide3.jpg" alt="Панорама эпохи динозавров">
+        <img src="images/wide4.jpg" alt="Динозавры среди древней растительности">
+      </div>
+      <div class="gallery-column">
+        <img src="images/predators.jpg" alt="Хищные динозавры">
+        <img src="images/herbivores.jpg" alt="Травоядные динозавры">
+      </div>
+    </div>
+    <div class="cards">
+      <div class="card-row">
+        <article class="card vertical" id="predators">
+          <h2>Тираннозавр</h2>
+          <p>Крупный хищный динозавр позднего мела. Мощные челюсти и острые зубы помогали ему охотиться на крупных животных.</p>
+          <img src="images/trex.jpg" alt="Тираннозавр">
+          <a class="details" href="https://ru.wikipedia.org/wiki/Тираннозавр">Подробнее »</a>
+        </article>
+        <article class="card vertical">
+          <h2>Спинозавр</h2>
+          <p>Хищник с высоким парусом на спине. Его вытянутая морда и конические зубы были приспособлены к ловле рыбы.</p>
+          <img src="images/spinosaurus.jpg" alt="Спинозавр">
+          <a class="details" href="https://ru.wikipedia.org/wiki/Спинозавр">Подробнее »</a>
+        </article>
+        <div class="card-column">
+          <article class="card horizontal">
+            <h2>Велоцираптор</h2>
+            <div class="description">
+              <p>Небольшой пернатый хищник. На каждой задней лапе находился крупный серповидный коготь.</p>
+              <a class="details" href="https://ru.wikipedia.org/wiki/Велоцираптор">Подробнее »</a>
+            </div>
+            <img src="images/velociraptor.jpg" alt="Велоцираптор">
+          </article>
+          <article class="card horizontal">
+            <h2>Галлимим</h2>
+            <div class="description">
+              <p>Быстроногий динозавр с длинной шеей и беззубым клювом. Внешним обликом напоминал современного страуса.</p>
+              <a class="details" href="https://ru.wikipedia.org/wiki/Галлимим">Подробнее »</a>
+            </div>
+            <img src="images/gallimimus.jpg" alt="Галлимим">
+          </article>
+        </div>
+      </div>
+      <div class="card-row cool">
+        <article class="card vertical" id="herbivores">
+          <img src="images/triceratops.jpg" alt="Трицератопс">
+          <h2>Трицератопс</h2>
+          <p>Травоядный динозавр с тремя рогами и костяным воротником. Обитал в Северной Америке в конце мелового периода.</p>
+          <a class="details" href="https://ru.wikipedia.org/wiki/Трицератопс">Подробнее »</a>
+        </article>
+        <article class="card vertical">
+          <img src="images/stegosaurus.jpg" alt="Стегозавр">
+          <h2>Стегозавр</h2>
+          <p>Травоядный обитатель поздней юры. Два ряда костяных пластин на спине и шипы на хвосте делают его легко узнаваемым.</p>
+          <a class="details" href="https://ru.wikipedia.org/wiki/Стегозавр">Подробнее »</a>
+        </article>
+        <div class="card-column">
+          <article class="card horizontal cool">
+            <img src="images/diplodocus.jpg" alt="Диплодок">
+            <h2>Диплодок</h2>
+            <div class="description">
+              <p>Длинношеий зауропод юрского периода. Небольшая голова, массивное тело и длинный хвост — его характерные черты.</p>
+              <a class="details" href="https://ru.wikipedia.org/wiki/Диплодок">Подробнее »</a>
+            </div>
+          </article>
+          <article class="card horizontal cool">
+            <img src="images/ankylosaurus.jpg" alt="Анкилозавр">
+            <h2>Анкилозавр</h2>
+            <div class="description">
+              <p>Бронированный травоядный динозавр. Тело защищали костяные пластины, а хвост заканчивался тяжёлой костяной булавой.</p>
+              <a class="details" href="https://ru.wikipedia.org/wiki/Анкилозавр">Подробнее »</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">2026 · Кислинский И.А. · Группа Б9124-09.03.04</footer>
+</body>
+</html>
